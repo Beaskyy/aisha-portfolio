@@ -112,7 +112,7 @@ export function PortfolioPage() {
           </div>
           <div className="about__grid">
             <div className="about__portrait" data-reveal>
-              <PortraitPlaceholder src="/image2.png" alt="Olasupo Aishat" />
+              <PortraitPlaceholder src="/image3.png" alt="Olasupo Aishat" />
               <p>Olasupo Aishat <span>Virtual Assistant</span></p>
             </div>
             <div className="about__copy" data-reveal>
